@@ -121,7 +121,7 @@ Implement personalization using a vector database to provide context-aware AI re
 
 ## Generating Synthetic Patient Data with Synthea
 
-To support development and testing, you can generate realistic synthetic patient data using [Synthea](https://github.com/synthetichealth/synthea).
+To support development and testing, generate medically accurate synthetic patient data using [Synthea](https://github.com/synthetichealth/synthea). Synthea creates realistic patient records following the HL7 FHIR standard, which should be used by the application to provide contextually relevant health coaching based on patient medical history and conditions.
 
 ### Quick Start
 
