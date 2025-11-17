@@ -36,31 +36,9 @@ Create a full-stack application with a React Native mobile frontend and Python F
    - Show activity cards when AI suggests activities
    - "Start" button on each activity card to navigate to activity screen
 
-2. **Activity Screens** (Three interactive screens, one per activity)
-   - **Diaphragmatic Breathing with Extended Exhale**
-     - Guided timer with inhale/exhale phases using 4s/6s cadence
-     - Visual breath ring or bar animation expanding/contracting with phase
-     - Start/Pause/Reset controls
-     - Total session duration: 4 minutes (configurable)
-     - Optional haptics at phase changes
-     - Subtle sound cues (toggleable)
-     - Display: Remaining session time, current phase, next phase cue
-   
-   - **Breathing Walk (Cadence 3:4)**
-     - Step-based cadence prompt: "Inhale 3 steps", "Exhale 4 steps"
-     - Metronome mode with step beep and phase change tones
-     - Toggle sound/haptics
-     - Pace helper: set approximate steps per minute
-     - Outdoor mode hint and large text for glanceability
-     - Display: Current phase, step count (optional manual tap to count), elapsed time
-   
-   - **Music Assisted Relaxation**
-     - Embedded audio player for bundled sample or remote playlist URL
-     - Play/Pause controls and volume slider
-     - Optional slow breathing overlay (5-6 breaths/min cue)
-     - Ambient background animation
-     - Dark theme friendly
-     - Display: Track title/duration (if available), session elapsed timer
+2. **Activity Screens**
+   - Include the name of the activity and the instructions for the activity
+   - No need to implement the activity itself, just display the name, description, instructions, and a button to start/end the activity
 
 **User Flow:**
 1. Patient opens application → Chat screen is displayed
@@ -98,13 +76,13 @@ Create a full-stack application with a React Native mobile frontend and Python F
    - Output: Full activity catalog (3 hardcoded activities)
 
 **Activity Catalog (Hardcoded):**
-- Diaphragmatic Breathing with Extended Exhale
+- **Diaphragmatic Breathing with Extended Exhale**
   - Description: Focused breathing to reduce stress and anxiety, and enhance mindfulness.
   - Instructions: Inhale through nose 4s, exhale through nose or pursed lips 6s. Repeat for 4 minutes.
-- Breathing Walk (Cadence 3:4)
+- **Breathing Walk (Cadence 3:4)**
   - Description: Easy walking to activate the parasympathetic nervous system and reduce stress.
   - Instructions: Inhale for 3 steps, exhale for 4 steps during easy walk.
-- Music Assisted Relaxation
+- **Music Assisted Relaxation**
   - Description: Relaxing music to reduce stress and anxiety.
   - Instructions: Listen to slow tempo, no lyrics playlist or nature sounds while breathing slowly.
 
