@@ -141,6 +141,37 @@ Implement personalization using a vector database to provide context-aware AI re
 - Include retrieved notes as context for AI response
 - Extend `/chat` response to report which note IDs were used
 
+## Generating Synthetic Patient Data with Synthea
+
+To support development and testing, you can generate realistic synthetic patient data using [Synthea](https://github.com/synthetichealth/synthea).
+
+### Quick Start
+
+Generate synthetic patient data using Docker:
+
+```bash
+# Generate 1 normal patient with FHIR and CSV output
+docker run --rm -v "$PWD/synthea_output:/output" \
+  synthetichealth/synthea:latest \
+  -p 1 \
+  --exporter.fhir.export=true \
+  --exporter.csv.export=true
+
+# Generate patients with multiple wellness-related conditions
+docker run --rm -v "$PWD/synthea_output:/output" \
+  synthetichealth/synthea:latest \
+  -p 1 \
+  -m metabolic_syndrome_disease \
+  --exporter.fhir.export=true \
+  --exporter.csv.export=true
+```
+
+The generated data will be in `./synthea_output/` with both FHIR JSON (`fhir/`) and CSV (`csv/`) formats.
+
+### Documentation
+
+For detailed configuration options, specific condition modules, and advanced usage, see the [Synthea documentation](https://github.com/synthetichealth/synthea/wiki).
+
 ## Deliverables
 - Fork of this repository with the completed tasks
 - Documentation of key architectural decisions
