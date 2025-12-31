@@ -1,1 +1,72 @@
-# Add services here
+services:
+  # PostgreSQL with pgvector
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: health-coach-db
+    environment:
+      POSTGRES_USER: healthcoach
+      POSTGRES_PASSWORD: healthcoach_secret
+      POSTGRES_DB: healthcoach
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U healthcoach -d healthcoach" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - health-coach-network
+
+  # FastAPI Backend
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: health-coach-backend
+    environment:
+      DATABASE_URL: postgresql+asyncpg://healthcoach:healthcoach_secret@db:5432/healthcoach
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:8000/health" ]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    volumes:
+      - ./synthea_output:/app/synthea_output:ro
+    networks:
+      - health-coach-network
+
+  # React Frontend
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_URL=http://localhost:8000
+    container_name: health-coach-web
+    environment:
+      VITE_API_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - health-coach-network
+
+volumes:
+  postgres_data:
+
+
+networks:
+  health-coach-network:
+    driver: bridge
