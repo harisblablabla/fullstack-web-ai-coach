@@ -1,4 +1,3 @@
--- Initialize database with required extensions and tables
 -- This script runs automatically when the PostgreSQL container starts
 
 -- Enable pgvector extension
@@ -30,7 +29,6 @@ CREATE TABLE IF NOT EXISTS patient_notes (
 CREATE INDEX IF NOT EXISTS idx_patient_notes_patient_id ON patient_notes(patient_id);
 
 -- Create vector similarity search index (only if table has data)
--- Note: IVFFlat index requires data to be present, so we use HNSW instead for empty tables
 CREATE INDEX IF NOT EXISTS idx_patient_notes_embedding ON patient_notes 
 USING hnsw (embedding vector_cosine_ops);
 
