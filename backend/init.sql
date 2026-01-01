@@ -28,33 +28,9 @@ CREATE TABLE IF NOT EXISTS patient_notes (
 -- Create indexes
 CREATE INDEX IF NOT EXISTS idx_patient_notes_patient_id ON patient_notes(patient_id);
 
--- Create vector similarity search index (only if table has data)
+-- Create vector similarity search index
 CREATE INDEX IF NOT EXISTS idx_patient_notes_embedding ON patient_notes 
 USING hnsw (embedding vector_cosine_ops);
-
--- Insert a demo patient for testing
-INSERT INTO patients (id, name, birth_date, gender, metadata)
-VALUES (
-    'demo-patient-001',
-    'Demo Patient',
-    '1985-06-15',
-    'female',
-    '{"source": "demo"}'::jsonb
-) ON CONFLICT (id) DO NOTHING;
-
--- Insert demo notes (without embeddings - they'll be generated on first use)
-INSERT INTO patient_notes (id, patient_id, content, source, metadata)
-VALUES 
-    ('demo-note-001', 'demo-patient-001', 
-     '[Condition] Diagnosis: Generalized Anxiety Disorder | Status: active', 
-     'demo', '{"resource_type": "Condition"}'::jsonb),
-    ('demo-note-002', 'demo-patient-001', 
-     '[Condition] Diagnosis: Essential Hypertension | Status: active', 
-     'demo', '{"resource_type": "Condition"}'::jsonb),
-    ('demo-note-003', 'demo-patient-001', 
-     '[Observation] Observation: Body Mass Index | Value: 26.5 kg/m2', 
-     'demo', '{"resource_type": "Observation"}'::jsonb)
-ON CONFLICT (id) DO NOTHING;
 
 -- Log successful initialization
 DO $$
