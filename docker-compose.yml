@@ -26,9 +26,10 @@ services:
       context: ./backend
       dockerfile: Dockerfile
     container_name: health-coach-backend
+    env_file:
+      - ./backend/.env
     environment:
       DATABASE_URL: postgresql+asyncpg://healthcoach:healthcoach_secret@db:5432/healthcoach
-      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}
     ports:
       - "8000:8000"
     depends_on:
@@ -36,10 +37,10 @@ services:
         condition: service_healthy
     healthcheck:
       test: [ "CMD", "curl", "-f", "http://localhost:8000/health" ]
-      interval: 10s
-      timeout: 5s
-      retries: 3
-      start_period: 10s
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 120s
     volumes:
       - ./synthea_output:/app/synthea_output:ro
     networks:
