@@ -1,0 +1,19 @@
+{
+  "runID": "40e22c99-3a19-4c1e-8f9c-8b6df706c340",
+  "seed": 1767291500596,
+  "clinicianSeed": 1767291500596,
+  "referenceTime": "20260101",
+  "endTime": "20260101",
+  "version": "master-branch-latest\n",
+  "patientCount": 1,
+  "providerCount": 1327,
+  "payerCount": 9,
+  "javaVersion": "17.0.17",
+  "generate.thread_pool_size": -1,
+  "generatorThreads": 8,
+  "runStartTime": "2026-01-01T18:18:20Z",
+  "runTimeInSeconds": 9,
+  "exporter.years_of_history": "10",
+  "state": "Massachusetts",
+  "modules": "*"
+}

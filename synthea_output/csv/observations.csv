@@ -1,0 +1,195 @@
+DATE,PATIENT,ENCOUNTER,CATEGORY,CODE,DESCRIPTION,VALUE,UNITS,TYPE
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,8302-2,Body Height,171.3,cm,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,72514-3,Pain severity - 0-10 verbal numeric rating [Score] - Reported,1.0,{score},numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,29463-7,Body Weight,84.0,kg,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,39156-5,Body mass index (BMI) [Ratio],28.6,kg/m2,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,8462-4,Diastolic Blood Pressure,83.0,mm[Hg],numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,8480-6,Systolic Blood Pressure,106.0,mm[Hg],numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,8867-4,Heart rate,76.0,/min,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,vital-signs,9279-1,Respiratory rate,15.0,/min,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,laboratory,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,122.4,mg/dL,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,laboratory,2571-8,Triglyceride [Mass/volume] in Serum or Plasma,147.4,mg/dL,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,laboratory,18262-6,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,39.8,mg/dL,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,laboratory,2085-9,Cholesterol in HDL [Mass/volume] in Serum or Plasma,53.1,mg/dL,numeric
+2016-12-23T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,social-history,72166-2,Tobacco smoking status,Never smoked tobacco (finding),,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,76501-6,Within the last year  have you been afraid of your partner or ex-partner,No,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93026-3,Do you feel physically and emotionally safe where you currently live [PRAPARE],Yes,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93027-1,Are you a refugee,No,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93028-9,Have you spent more than 2 nights in a row in a jail  prison  detention center  or juvenile correctional facility in past 1 year [PRAPARE],No,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93038-8,Stress level,Not at all,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93029-7,How often do you see or talk to people that you care about and feel close to [PRAPARE],5 or more times a week,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93030-5,Has lack of transportation kept you from medical appointments  meetings  work  or from getting things needed for daily living,No,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93031-3,Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE],Utilities,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,63586-2,What was your best estimate of the total income of all family members from all sources  before taxes  in last year [PhenX],44266,/a,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,76437-3,Primary insurance,Private insurance,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,67875-5,Employment status - current,Full-time work,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,82589-3,Highest level of education,High school diploma or GED,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,56799-0,Address,640 Pacocha Grove Unit 18,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93033-9,Are you worried about losing your housing [PRAPARE],Yes,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,71802-3,Housing status,I have housing,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,63512-8,How many people are living or staying at this address [#],6.0,{#},numeric
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,54899-0,Preferred language,English,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93034-7,Discharged from the U.S. Armed Forces,No,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,93035-4,Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE],No,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,32624-9,Race,White,,text
+2016-12-23T04:27:44Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,56051-6,Hispanic or Latino,No,,text
+2016-12-23T04:43:23Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,70274-6,Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ],3.0,{score},numeric
+2016-12-23T05:24:22Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,55758-7,Patient Health Questionnaire 2 item (PHQ-2) total score [Reported],4.0,{score},numeric
+2016-12-23T05:50:36Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,44261-6,Patient Health Questionnaire 9 item (PHQ-9) total score [Reported],20.0,{score},numeric
+2016-12-23T06:28:06Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-18d9-14590b57c079,survey,75626-2,Total score [AUDIT-C],1.0,{score},numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,8302-2,Body Height,171.3,cm,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,72514-3,Pain severity - 0-10 verbal numeric rating [Score] - Reported,1.0,{score},numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,29463-7,Body Weight,87.3,kg,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,39156-5,Body mass index (BMI) [Ratio],29.7,kg/m2,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,8462-4,Diastolic Blood Pressure,81.0,mm[Hg],numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,8480-6,Systolic Blood Pressure,106.0,mm[Hg],numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,8867-4,Heart rate,97.0,/min,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,vital-signs,9279-1,Respiratory rate,16.0,/min,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,188.2,mg/dL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,2571-8,Triglyceride [Mass/volume] in Serum or Plasma,123.9,mg/dL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,18262-6,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,110.0,mg/dL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,2085-9,Cholesterol in HDL [Mass/volume] in Serum or Plasma,53.4,mg/dL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,6690-2,Leukocytes [#/volume] in Blood by Automated count,5.0,10*3/uL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,789-8,Erythrocytes [#/volume] in Blood by Automated count,5.2,10*6/uL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,15.2,g/dL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,4544-3,Hematocrit [Volume Fraction] of Blood by Automated count,43.0,%,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,787-2,MCV [Entitic mean volume] in Red Blood Cells by Automated count,88.1,fL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,785-6,MCH [Entitic mass] by Automated count,27.6,pg,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,786-4,MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count,35.3,g/dL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,788-0,Erythrocyte [DistWidth] in Blood by Automated count,42.5,fL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,777-3,Platelets [#/volume] in Blood by Automated count,228.2,10*3/uL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,32207-3,Platelet distribution width [Entitic volume] in Blood by Automated count,469.9,fL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,laboratory,32623-1,Platelet [Entitic mean volume] in Blood by Automated count,9.8,fL,numeric
+2019-12-27T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,social-history,72166-2,Tobacco smoking status,Never smoked tobacco (finding),,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,76501-6,Within the last year  have you been afraid of your partner or ex-partner,No,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93026-3,Do you feel physically and emotionally safe where you currently live [PRAPARE],Yes,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93027-1,Are you a refugee,No,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93028-9,Have you spent more than 2 nights in a row in a jail  prison  detention center  or juvenile correctional facility in past 1 year [PRAPARE],No,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93038-8,Stress level,A little bit,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93029-7,How often do you see or talk to people that you care about and feel close to [PRAPARE],3 to 5 times a week,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93030-5,Has lack of transportation kept you from medical appointments  meetings  work  or from getting things needed for daily living,No,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93031-3,Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE],I choose not to answer this question,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,63586-2,What was your best estimate of the total income of all family members from all sources  before taxes  in last year [PhenX],44266,/a,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,76437-3,Primary insurance,Private insurance,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,67875-5,Employment status - current,Unemployed,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,82589-3,Highest level of education,High school diploma or GED,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,56799-0,Address,640 Pacocha Grove Unit 18,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93033-9,Are you worried about losing your housing [PRAPARE],Yes,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,71802-3,Housing status,I have housing,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,63512-8,How many people are living or staying at this address [#],6.0,{#},numeric
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,54899-0,Preferred language,English,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93034-7,Discharged from the U.S. Armed Forces,No,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,93035-4,Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE],No,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,32624-9,Race,White,,text
+2019-12-27T04:42:02Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,56051-6,Hispanic or Latino,No,,text
+2019-12-27T05:19:14Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,survey,75626-2,Total score [AUDIT-C],2.0,{score},numeric
+2020-06-19T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-d38b-4268d6973a32,social-history,82810-3,Pregnancy status,Pregnant,,text
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,8302-2,Body Height,171.3,cm,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,72514-3,Pain severity - 0-10 verbal numeric rating [Score] - Reported,1.0,{score},numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,29463-7,Body Weight,88.7,kg,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,39156-5,Body mass index (BMI) [Ratio],30.2,kg/m2,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,8462-4,Diastolic Blood Pressure,87.0,mm[Hg],numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,8480-6,Systolic Blood Pressure,104.0,mm[Hg],numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,8867-4,Heart rate,99.0,/min,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,vital-signs,9279-1,Respiratory rate,16.0,/min,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,laboratory,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,207.5,mg/dL,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,laboratory,2571-8,Triglyceride [Mass/volume] in Serum or Plasma,144.4,mg/dL,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,laboratory,18262-6,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,120.0,mg/dL,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,laboratory,2085-9,Cholesterol in HDL [Mass/volume] in Serum or Plasma,58.7,mg/dL,numeric
+2022-12-30T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,social-history,72166-2,Tobacco smoking status,Never smoked tobacco (finding),,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,76501-6,Within the last year  have you been afraid of your partner or ex-partner,No,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93026-3,Do you feel physically and emotionally safe where you currently live [PRAPARE],Yes,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93027-1,Are you a refugee,No,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93028-9,Have you spent more than 2 nights in a row in a jail  prison  detention center  or juvenile correctional facility in past 1 year [PRAPARE],No,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93038-8,Stress level,A little bit,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93029-7,How often do you see or talk to people that you care about and feel close to [PRAPARE],3 to 5 times a week,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93030-5,Has lack of transportation kept you from medical appointments  meetings  work  or from getting things needed for daily living,No,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93031-3,Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE],I choose not to answer this question,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,63586-2,What was your best estimate of the total income of all family members from all sources  before taxes  in last year [PhenX],44266,/a,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,76437-3,Primary insurance,Private insurance,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,67875-5,Employment status - current,Full-time work,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,82589-3,Highest level of education,High school diploma or GED,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,56799-0,Address,640 Pacocha Grove Unit 18,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93033-9,Are you worried about losing your housing [PRAPARE],Yes,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,71802-3,Housing status,I have housing,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,63512-8,How many people are living or staying at this address [#],6.0,{#},numeric
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,54899-0,Preferred language,English,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93034-7,Discharged from the U.S. Armed Forces,No,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,93035-4,Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE],No,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,32624-9,Race,White,,text
+2022-12-30T04:19:48Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,56051-6,Hispanic or Latino,No,,text
+2022-12-30T05:01:21Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,76504-0,Total score [HARK],0.0,{score},numeric
+2022-12-30T05:40:51Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-87c0-a591b1ecb72e,survey,55758-7,Patient Health Questionnaire 2 item (PHQ-2) total score [Reported],2.0,{score},numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,8302-2,Body Height,171.3,cm,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,72514-3,Pain severity - 0-10 verbal numeric rating [Score] - Reported,3.0,{score},numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,29463-7,Body Weight,88.7,kg,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,39156-5,Body mass index (BMI) [Ratio],30.2,kg/m2,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,8462-4,Diastolic Blood Pressure,81.0,mm[Hg],numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,8480-6,Systolic Blood Pressure,104.0,mm[Hg],numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,8867-4,Heart rate,81.0,/min,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,vital-signs,9279-1,Respiratory rate,15.0,/min,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,6690-2,Leukocytes [#/volume] in Blood by Automated count,6.8,10*3/uL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,789-8,Erythrocytes [#/volume] in Blood by Automated count,4.2,10*6/uL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,718-7,Hemoglobin [Mass/volume] in Blood,13.2,g/dL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,4544-3,Hematocrit [Volume Fraction] of Blood by Automated count,48.0,%,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,787-2,MCV [Entitic mean volume] in Red Blood Cells by Automated count,89.7,fL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,785-6,MCH [Entitic mass] by Automated count,32.0,pg,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,786-4,MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count,33.1,g/dL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,788-0,Erythrocyte [DistWidth] in Blood by Automated count,45.3,fL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,777-3,Platelets [#/volume] in Blood by Automated count,298.6,10*3/uL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,32207-3,Platelet distribution width [Entitic volume] in Blood by Automated count,256.6,fL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,laboratory,32623-1,Platelet [Entitic mean volume] in Blood by Automated count,10.4,fL,numeric
+2025-10-17T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,social-history,72166-2,Tobacco smoking status,Never smoked tobacco (finding),,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,76501-6,Within the last year  have you been afraid of your partner or ex-partner,No,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93026-3,Do you feel physically and emotionally safe where you currently live [PRAPARE],No,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93027-1,Are you a refugee,No,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93028-9,Have you spent more than 2 nights in a row in a jail  prison  detention center  or juvenile correctional facility in past 1 year [PRAPARE],No,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93038-8,Stress level,A little bit,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93029-7,How often do you see or talk to people that you care about and feel close to [PRAPARE],5 or more times a week,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93030-5,Has lack of transportation kept you from medical appointments  meetings  work  or from getting things needed for daily living,No,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93031-3,Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE],I choose not to answer this question,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,63586-2,What was your best estimate of the total income of all family members from all sources  before taxes  in last year [PhenX],44266,/a,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,76437-3,Primary insurance,Private insurance,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,67875-5,Employment status - current,Full-time work,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,82589-3,Highest level of education,High school diploma or GED,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,56799-0,Address,640 Pacocha Grove Unit 18,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93033-9,Are you worried about losing your housing [PRAPARE],Yes,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,71802-3,Housing status,I have housing,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,63512-8,How many people are living or staying at this address [#],6.0,{#},numeric
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,54899-0,Preferred language,English,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93034-7,Discharged from the U.S. Armed Forces,No,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,93035-4,Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE],No,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,32624-9,Race,White,,text
+2025-10-17T04:18:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,56051-6,Hispanic or Latino,No,,text
+2025-10-17T04:34:08Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,70274-6,Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ],3.0,{score},numeric
+2025-10-17T05:15:03Z,da902b82-2505-4d5c-6117-3627f9f0c76c,da902b82-2505-4d5c-6133-2e5edf1bf966,survey,82667-7,Total score [DAST-10],1.0,{score},numeric
+2016-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,29.9,a,numeric
+2017-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,30.9,a,numeric
+2018-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,31.9,a,numeric
+2019-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,32.9,a,numeric
+2020-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,33.9,a,numeric
+2021-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,34.8,a,numeric
+2022-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,35.8,a,numeric
+2023-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,36.8,a,numeric
+2024-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,37.8,a,numeric
+2025-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QALY,QALY,38.8,a,numeric
+2016-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.1,a,numeric
+2017-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.1,a,numeric
+2018-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.1,a,numeric
+2019-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.1,a,numeric
+2020-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.1,a,numeric
+2021-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.2,a,numeric
+2022-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.2,a,numeric
+2023-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.2,a,numeric
+2024-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.2,a,numeric
+2025-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,DALY,DALY,0.2,a,numeric
+2016-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2017-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2018-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2019-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2020-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2021-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2022-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2023-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2024-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
+2025-10-11T03:47:56Z,da902b82-2505-4d5c-6117-3627f9f0c76c,,,QOLS,QOLS,1.0,{score},numeric
