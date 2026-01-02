@@ -46,12 +46,9 @@ export function ActivityLayout({
                         </svg>
                     </button>
                     <div className="flex-1">
-                        <h1 className="text-lg font-semibold text-white truncate">
+                        <h1 className="text-lg font-semibold text-white line-clamp-2">
                             {title}
                         </h1>
-                        {description && (
-                            <p className="text-sm text-gray-400 truncate">{description}</p>
-                        )}
                     </div>
                 </div>
             </header>

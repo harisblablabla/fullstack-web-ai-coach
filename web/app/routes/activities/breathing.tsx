@@ -67,7 +67,26 @@ export default function BreathingActivity() {
             title={activity.name}
             description={activity.description}
         >
-            <div className="flex flex-col items-center gap-8">
+            <div className="flex flex-col items-center gap-6">
+                {/* Icon */}
+                <div className="w-24 h-24 rounded-full bg-linear-to-br from-green-400/20 to-yellow-500/20 flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-12 h-12 text-green-400">
+                        <path fillRule="evenodd"
+                            d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25Zm0 8.625a1.125 
+1.125 0 1 0 0 2.25 1.125 1.125 0 0 0 0-2.25ZM15.375 12a1.125 1.125 0 1 1 2.25 0 1.125 1.125 0 0 1-2.25 0ZM7.5 10.875a1.125 1.125 0 1 0 0 2.25 1.125 1.125 0 0 0 0-2.25Z"
+                            clipRule="evenodd" />
+                    </svg>
+                </div>
+
+                {/* Title */}
+                <div className="text-center">
+                    <h2 className="text-2xl font-bold text-white mb-2">
+                        {activity.name}
+                    </h2>
+                    <p className="text-gray-400 max-w-md">
+                        {activity.description}
+                    </p>
+                </div>
                 {/* Breathing circle */}
                 <BreathingCircle
                     phase={phase}
