@@ -93,6 +93,7 @@ app/
 RESTful endpoints with clear naming:
 - `GET /health` - Health check
 - `GET /activities` - Activity catalog
+- `GET /activities/{activity_id}` - Activity details by id
 - `POST /chat` - Send message, get AI response
 - `GET /patients` - List patients for selector
 - `POST /patients/ingest` - Import Synthea data
