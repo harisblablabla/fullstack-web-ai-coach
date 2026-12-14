@@ -128,13 +128,13 @@ Health checks ensure proper startup order: db → backend → web
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd backend-mobile-ai-coach-test-haris-fadhilah
+cd backend-web-ai-coach
 
-# Copy environment example and add the API key
+# Copy environment example and add your API key
 cp backend/.env.example backend/.env
 ```
 
-Edit `backend/.env` with the credentials I shared within the email:
+Update `backend/.env` with your environment credentials:
 ```env
 OPENROUTER_API_KEY=your_openrouter_api_key_here
 DATABASE_URL=your_database_url_here
@@ -143,7 +143,7 @@ EMBEDDING_MODEL=your_embedding_model_here
 
 ### Step 2: Generate Synthea Patient Data
 
-I have already generated the Synthea patient data and placed it in the `synthea_output` directory. but if you want to generate it again, you can use the following command:
+Pre-generated Synthea patient data is already included in the `synthea_output` directory. To regenerate it, run:
 
 ```bash
 # Generate 3 synthetic patients with FHIR data
