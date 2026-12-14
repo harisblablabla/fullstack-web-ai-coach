@@ -6,6 +6,7 @@ import type {
     Activity,
     ChatRequest,
     ChatResponse,
+    PatientsNotesResponse,
     PatientsResponse,
 } from '~/types';
 
@@ -72,6 +73,11 @@ export async function sendChatMessage(
  */
 export async function getPatients(): Promise<PatientsResponse> {
     return fetchApi('/patients');
+}
+
+// get all patients notes
+export async function getPatientsNotes(patientId: string): Promise<PatientsNotesResponse> {
+    return fetchApi(`/patients/${patientId}/notes`);
 }
 
 export { ApiError };

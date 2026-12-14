@@ -3,11 +3,12 @@
  */
 
 import { useState, useEffect, useCallback } from 'react';
-import type { PatientInfo } from '~/types';
-import { getPatients } from '~/lib/api/client';
+import type { PatientInfo, PatientNote } from '~/types';
+import { getPatients, getPatientsNotes } from '~/lib/api/client';
 
 export function usePatients() {
     const [patients, setPatients] = useState<PatientInfo[]>([]);
+    const [patientsNotes, setPatientsNotes] = useState<PatientNote[]>([]);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
 
@@ -27,12 +28,30 @@ export function usePatients() {
         }
     }, []);
 
+    const fetchPatientsNotes = useCallback(async (patientId: string) => {
+        setIsLoading(true);
+        setError(null);
+
+        try {
+            const response = await getPatientsNotes(patientId);
+            setPatientsNotes(response.patients_notes);
+        } catch (err) {
+            const errorMessage =
+                err instanceof Error ? err.message : 'Failed to fetch patients';
+            setError(errorMessage);
+        } finally {
+            setIsLoading(false);
+        }
+    }, []);
+
     useEffect(() => {
         fetchPatients();
+        fetchPatientsNotes('da902b82-2505-4d5c-6117-3627f9f0c76c')
     }, [fetchPatients]);
 
     return {
         patients,
+        patientsNotes,
         isLoading,
         error,
         refetch: fetchPatients,

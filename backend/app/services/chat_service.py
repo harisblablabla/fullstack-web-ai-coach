@@ -58,6 +58,8 @@ class ChatService:
                 logger.info(f"Using {len(context_note_ids)} notes for context")
         
         # Build prompt and call AI
+        logger.info('after relevant context')
+        logger.info(context)
         user_prompt = build_chat_prompt(request.question, context)
         
         try:
@@ -75,6 +77,10 @@ class ChatService:
         
         # Parse and validate AI response
         parsed = parse_ai_response(raw_response)
+        logger.info('raw response')
+        logger.info(raw_response)
+        logger.info('parsed')
+        logger.info(parsed)
         
         # Sanitize answer
         answer = sanitize_answer(parsed.get("answer", ""))

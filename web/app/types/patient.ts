@@ -12,3 +12,15 @@ export interface PatientInfo {
 export interface PatientsResponse {
     patients: PatientInfo[];
 }
+
+export interface PatientNote {
+    id: string;
+    patient_id: string;
+    content: string;
+    created_at: string;
+    updated_at: string;
+}
+
+export interface PatientsNotesResponse {
+    patients_notes: PatientNote[];
+}

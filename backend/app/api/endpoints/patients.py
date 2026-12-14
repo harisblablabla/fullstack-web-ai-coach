@@ -8,6 +8,7 @@ from app.data.database import get_db
 from app.models.patient import PatientsResponse
 from app.services.fhir_parser import ingest_synthea_directory
 from app.services.rag_service import get_rag_service
+from app.services.patient_service import get_patient_service
 
 
 router = APIRouter(prefix="/patients", tags=["patients"])
@@ -24,6 +25,16 @@ async def get_patients(
     service = get_rag_service(db)
     patients = await service.get_all_patients()
     return PatientsResponse(patients=patients)
+
+@router.get("/{patient_id}/notes")
+async def get_patients_notes(
+    patient_id: str,
+    db: AsyncSession = Depends(get_db),
+):
+    """Get all notes for a specific patient."""
+    service = get_patient_service(db)
+    notes = await service.get_patient_notes(patient_id)
+    return notes
 
 
 @router.post("/ingest")

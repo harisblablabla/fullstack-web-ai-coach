@@ -4,6 +4,7 @@ from app.services.chat_service import ChatService, get_chat_service
 from app.services.fhir_parser import FHIRParser, ingest_synthea_directory
 from app.services.openrouter import OpenRouterService, get_openrouter_service
 from app.services.rag_service import RAGService, get_rag_service
+from app.services.patient_service import PatientService, get_patient_service
 
 __all__ = [
     # Activity
@@ -21,4 +22,7 @@ __all__ = [
     # RAG
     "RAGService",
     "get_rag_service",
+    # Patient
+    "PatientService",
+    "get_patient_service",
 ]
